@@ -14,6 +14,29 @@
       height: 100vh;
     }
 
+    .top-header {
+      position: absolute;
+      top: 12px;
+      right: 20px;
+      display: flex;
+      gap: 10px;
+    }
+
+    .top-header a {
+      text-decoration: none;
+      padding: 6px 12px;
+      font-size: 14px;
+      border-radius: 6px;
+      border: 1px solid white;
+      color: white;
+      background: rgba(0,0,0,0.25);
+      transition: 0.2s;
+    }
+
+    .top-header a:hover {
+      background: rgba(0,0,0,0.45);
+    }
+
     .container {
       background-color: #fff;
       padding: 40px;
@@ -84,17 +107,26 @@
 </head>
 
 <body>
+
+  <div class="top-header">
+    <a href="login.jsp">Login</a>
+    <a href="signup.jsp">Signup</a>
+  </div>
+
   <div class="container">
     <div class="logo"> Udyoga Setu Job Portal</div>
     <h2>Find Jobs Easily</h2>
+
     <form action="search-jobs" method="get">
       <input type="text" name="jobTitle" placeholder="Enter Job Title (e.g. Java Developer)" required><br>
       <input type="text" name="jobLocation" placeholder="Enter Location (e.g. Hyderabad)" required><br>
       <button type="submit"> Search Jobs</button>
     </form>
+
     <div class="footer">
       Helping graduates find city opportunities 
     </div>
   </div>
+
 </body>
 </html>
