@@ -109,8 +109,8 @@
 <body>
 
   <div class="top-header">
-    <a href="login.jsp">Login</a>
-    <a href="signup.jsp">Signup</a>
+    <a href="login">Login</a>
+    <a href="signup">Signup</a>
   </div>
 
   <div class="container">
